@@ -1,9 +1,9 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:09090B,45:2B090D,100:8F1725&text=HABIL%20ASWAD&fontSize=42&fontColor=F8EDEF&fontAlignY=38&desc=I%20MAKE%20DATA%20DO%20THINGS.&descSize=15&descColor=E7B9C0&descAlignY=59&animation=fadeIn" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=170&color=0:09090B,45:2B090D,100:8F1725&text=HABIL%20ASWAD&fontSize=38&fontColor=F8EDEF&fontAlignY=38&desc=I%20MAKE%20DATA%20DO%20THINGS.&descSize=13&descColor=E7B9C0&descAlignY=60&animation=fadeIn" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2400&pause=800&color=E07886&center=true&vCenter=true&width=720&lines=training+models%2C+not+ just+collecting+badges;turning+messy+data+into+useful+signals;computer+vision+%7C+language+models+%7C+analytics;experiment.+break.+debug.+repeat." alt="Rotating intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=2400&pause=800&color=E07886&center=true&vCenter=true&width=720&height=35&lines=training+models%2C+not+just+collecting+badges;turning+messy+data+into+useful+signals;computer+vision+%7C+language+models+%7C+analytics;experiment.+break.+debug.+repeat." alt="Rotating introduction"/>
 </div>
 
 <p align="center">
