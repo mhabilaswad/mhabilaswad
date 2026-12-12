@@ -43,7 +43,59 @@
 ## `01 — RECENTLY IN THE LAB`
 
 <!-- PROJECTS:START -->
-<p align="center"><i>Project cards are generated automatically from the latest public repositories updated on this account.</i></p>
+<table>
+<tr>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/mhabilaswad/iiano-cafe-frontend">iiano-cafe-frontend</a></h3>
+  <p>A university project featuring a cafe table reservation web application with user authentication, online booking, reservation management, and an admin dashboard, built with Next.js.</p>
+  <p>
+    <sub><code>TypeScript</code> &nbsp; ★ 0 &nbsp; Forks 0</sub><br/>
+    <sub>Updated 12 Dec 2026</sub>
+  </p>
+</td>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/mhabilaswad/hntiket-mobile-automation">hntiket-mobile-automation</a></h3>
+  <p>A university project implementing automated functional UI testing for the HN Tiket Android application using Appium, Java, and Selenium WebDriver.</p>
+  <p>
+    <sub><code>Java</code> &nbsp; ★ 0 &nbsp; Forks 0</sub><br/>
+    <sub>Updated 12 Dec 2026</sub>
+  </p>
+</td></tr>
+<tr>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/mhabilaswad/hn_ticket">hn_ticket</a></h3>
+  <p>A university project featuring an Android application for booking movie and event tickets in Indonesia, built with Kotlin, SQLite, and Material Design.</p>
+  <p>
+    <sub><code>Kotlin</code> &nbsp; ★ 0 &nbsp; Forks 0</sub><br/>
+    <sub>Updated 12 Dec 2026</sub>
+  </p>
+</td>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/mhabilaswad/restaurant_reservation_ocl">restaurant_reservation_ocl</a></h3>
+  <p>A university project documenting Object Constraint Language (OCL) specifications for a component-based restaurant reservation system, including table, reservation, and user management interfaces.</p>
+  <p>
+    <sub><code>Code</code> &nbsp; ★ 0 &nbsp; Forks 0</sub><br/>
+    <sub>Updated 12 Dec 2026</sub>
+  </p>
+</td></tr>
+<tr>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/mhabilaswad/greenpoint">greenpoint</a></h3>
+  <p>A university project featuring a plant-based social platform with CNN-powered plant health classification, user image sharing, and an AI-powered plant chatbot.</p>
+  <p>
+    <sub><code>TypeScript</code> &nbsp; ★ 0 &nbsp; Forks 0</sub><br/>
+    <sub>Updated 12 Dec 2026</sub>
+  </p>
+</td>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/mhabilaswad/medsearch">medsearch</a></h3>
+  <p>A university project featuring a web-based medicine search platform that helps users find information about medications, including dosage, indications, and potential side effects.</p>
+  <p>
+    <sub><code>TypeScript</code> &nbsp; ★ 0 &nbsp; Forks 0</sub><br/>
+    <sub>Updated 12 Dec 2026</sub>
+  </p>
+</td></tr>
+</table>
 <!-- PROJECTS:END -->
 
 <p align="right"><sub>Auto-refreshed from public GitHub repositories · newest updates first</sub></p>
