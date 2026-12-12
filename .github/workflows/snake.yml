@@ -5,6 +5,9 @@ on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
 
 permissions:
   contents: write
@@ -12,17 +15,17 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
-      - name: Generate contribution snake
-        uses: Platane/snk@v3
+      - name: Generate snake animation
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: mhabilaswad
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Deploy to output branch
+            dist/github-contribution-grid-snake.svg?color_snake=%23E05A5A&color_dots=%230D0B0C,%233B0B0B,%237A1018,%23B31B1B,%23E05A5A
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23E05A5A&color_dots=%230D0B0C,%233B0B0B,%237A1018,%23B31B1B,%23E05A5A
+      - name: Push generated files to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
